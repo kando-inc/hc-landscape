@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-11-28T04:23:28+09:00",
+  "last_updated": "2026-11-29T03:22:50+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-11-28",
+      "title": "｢嵐｣社長《タレントの政治利用に異議》が｢戦争賛成者｣と批判殺到…実は反戦と縁が深い？ジャニタレの\"意外な背景\" | ライフ | 東洋経済オンライン",
+      "summary": "嵐の楽曲を反戦デモに使用しようという動きの中で､｢株式会社嵐｣の四宮隆史社長のXポストが注目を集めています。嵐をはじめとしたSTARTOのタレントと\"反戦\"を巡",
+      "cat": "deep",
+      "source": "東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966236?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "改善の得意な現場こそ、実は変革に向いている 『なぜあのマネジャーには人がついてくるのか 「北風と太陽」のリーダーシップ論』第15回",
+      "summary": "中間管理職から見れば、変革は遠い話に聞こえる。しかし「変えていく」ことに伴うダイナミズムは、チーム全体をぐっと高いところへ押し上げる効果をもたらす。リーダーシッ",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15129"
+    },
     {
       "date": "2026-11-27",
       "title": "Plan・Do・See高収益の理由　浅葉社長「新規出店は全席を毎日埋めてから」  (Plan・Do・Seeの人的資本経営)",
@@ -225,22 +241,6 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/12594"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "第62回労働政策審議会人材開発分科会（オンライン併用）の開催について",
-      "summary": "",
-      "cat": "policy",
-      "source": "厚生労働省",
-      "url": "https://www.mhlw.go.jp/stf/newpage_77440.html"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "マネジメントのイデオロギーに挑む3つの視点 連載『経営は何をすべきか』第10回",
-      "summary": "『ウォール・ストリート・ジャーナル』誌で「世界ナンバー1の経営思想家」に選ばれ、『コア・コンピタンス経営』や『経営の未来』でも知られるロンドン・ビジネススクール",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15004"
     }
   ]
 }
