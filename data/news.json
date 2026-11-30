@@ -1,14 +1,30 @@
 {
-  "last_updated": "2026-11-29T03:22:50+09:00",
+  "last_updated": "2026-11-30T03:50:40+09:00",
   "total": 30,
   "articles": [
     {
-      "date": "2026-11-28",
-      "title": "｢嵐｣社長《タレントの政治利用に異議》が｢戦争賛成者｣と批判殺到…実は反戦と縁が深い？ジャニタレの\"意外な背景\" | ライフ | 東洋経済オンライン",
-      "summary": "嵐の楽曲を反戦デモに使用しようという動きの中で､｢株式会社嵐｣の四宮隆史社長のXポストが注目を集めています。嵐をはじめとしたSTARTOのタレントと\"反戦\"を巡",
+      "date": "2026-11-30",
+      "title": "組織目標達成の新たなツール分散データ処理",
+      "summary": "新たなる発展が期待される情報処理を最大限に活用するために、マネジャーが知っておかねばならないことは何か。",
       "cat": "deep",
-      "source": "東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966236?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/14447"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "課題も含めて開示する、味の素の経営戦略と連動した人的資本経営 味の素 人事部グローバル企画グループマネージャー 河村博司氏に聞く",
+      "summary": "味の素グループは、人的資本に関する情報開示において、他社の模倣や横並びを意識することなく、自社独自の開示姿勢を貫き、課題やネガティブな情報も赤裸々に開示してきた",
+      "cat": "policy",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15217"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "問題があるのに辞めさせられない「アンタッチャブル人材」にどう対処するか 経営トップとの関係や過去の実績が制約に",
+      "summary": "あなたの組織には、チームのパフォーマンスを阻害し、個人としても成果を出していないにもかかわらず、辞めさせることができない「アンタッチャブル人材」がいないだろうか",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/14909"
     },
     {
       "date": "2026-11-28",
@@ -33,6 +49,14 @@
       "cat": "tech",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/14908"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "｢嵐｣社長《タレントの政治利用に異議》が｢戦争賛成者｣と批判殺到…実は反戦と縁が深い？ジャニタレの\"意外な背景\" | ライフ | 東洋経済オンライン",
+      "summary": "嵐の楽曲を反戦デモに使用しようという動きの中で､｢株式会社嵐｣の四宮隆史社長のXポストが注目を集めています。嵐をはじめとしたSTARTOのタレントと\"反戦\"を巡",
+      "cat": "deep",
+      "source": "東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966236?utm_source=rss&utm_medium=http&utm_campaign=link_back"
     },
     {
       "date": "2026-11-27",
@@ -217,30 +241,6 @@
       "cat": "explore",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/9531"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "「全世代型リ・スキリング国民運動」（あなたのリスキリングアクション）を推進します",
-      "summary": "",
-      "cat": "policy",
-      "source": "厚生労働省",
-      "url": "https://www.mhlw.go.jp/stf/newpage_77386.html"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "AIの進化で問い直される「新卒採用」　価値創造につながる3大パターン (人的資本経営のキホン)",
-      "summary": "企業の戦略の根幹といえる採用を見直す時が来ている。新卒採用が特に効果を発揮する3つのケースを見る。",
-      "cat": "tech",
-      "source": "日経ビジネス",
-      "url": "https://business.nikkei.com/atcl/gen/19/00614/111000034/"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "企業変革の落とし穴 【名著論文再掲】チェンジ・リーダーの8つの心得",
-      "summary": "多くの変革担当者が変革プロジェクトと一緒に社内の表舞台から消えていく。なぜなら、変革と銘打たれた活動は、まず成功しないからだ。役員以下、組織の構成メンバーが心の",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/12594"
     }
   ]
 }
