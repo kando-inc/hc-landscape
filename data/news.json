@@ -1,7 +1,47 @@
 {
-  "last_updated": "2026-12-01T11:19:59+09:00",
+  "last_updated": "2026-12-02T17:55:54+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-02",
+      "title": "｢視聴率を下げる気か！｣と責められたTVer､｢鬼門｣と呼ばれたベネッセのUdemy…逆風を越えた2人の【謙虚で真摯な】巻き込み術 | キャリア・教育 | 東洋経済オンライン",
+      "summary": "新規事業の担当者が社内で孤立しがちなのはなぜか。実際に｢TVer｣や｢Udemy｣プロジェクトを担った現場のリーダーは､\"カリスマ性\"ではなく謙虚と気配りで周囲",
+      "cat": "explore",
+      "source": "東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966176?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "そろそろインターネットに制限を",
+      "summary": "インターネットのイノベーションもそろそろ落ち着きつつあるが、そのアナーキズムからさまざまな弊害が生じている。そろそろインターネットに規制が必要になりつつある。",
+      "cat": "explore",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/14548"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "経営者と管理者の言動にみる成功と失敗 したたかな官僚組織を生きる",
+      "summary": "何世代もの間、アメリカ人は企業経営のなかで出世する道は一生懸命に働き、的確な意思決定を下すことだと教えられてきた。世の中が官僚化して、このことがまったく変わって",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/9513"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "米中間選挙で鮮明になった「AIへの反発」に企業はどう備えるべきか 規制の不確実性を競争優位に変える",
+      "summary": "米国の中間選挙では、AIの急速な進歩やデータセンター建設への懸念が主要な争点となり、各地で規制強化を支持する動きが広がった。「イノベーションに許可は不要」という",
+      "cat": "tech",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15171"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "言葉のなまりなど「話し方」が昇進に与える影響 対人スキル重視の職場で恩恵を受けるのは誰か",
+      "summary": "AIの普及に伴い、職場ではコミュニケーション能力や社会的スキルの重要性が高まっている。ハーバード・ビジネス・スクール（HBS）助教授のカディーム・ノレイらの研究",
+      "cat": "tech",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/14942"
+    },
     {
       "date": "2026-12-01",
       "title": "企業文化の影響力",
@@ -201,46 +241,6 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/14906"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "NVIDIAを揺るがした｢人的リスク｣は他人事ではない､アメリカ中間選挙後に変わるサイバーセキュリティの焦点 | ビジネス | 東洋経済オンライン",
-      "summary": "2026年の米中間選挙で民主党が議会を掌握し､アメリカのサイバーセキュリティ政策は大きな転機を迎えた。トランプ政権の組織改革やAIをめぐる米中競争といった激変の",
-      "cat": "tech",
-      "source": "東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/965133?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "人事部長は将来の経営者人材 出世のステップ",
-      "summary": "",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14536"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "KDDIが示す勤務間インターバル定着の道筋　導入義務化にはなお高いハードル (人的資本の現場から)",
-      "summary": "勤務終了から次の勤務開始まで一定の休息時間を確保する「勤務間インターバル制度」をめぐる議論が新たな局面を迎えている。導入は義務化する方向に向かうと見られている中",
-      "cat": "deep",
-      "source": "日経ビジネス",
-      "url": "https://business.nikkei.com/atcl/gen/19/00636/111800131/"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "限られたメンバーで増え続ける仕事に対処する方法 リーダーが自滅せず、チームを動かす実践的なアプローチ",
-      "summary": "多くのリーダーが過剰な仕事量に押し潰されそうになっている。すべてを自分で抱え込めば燃え尽き、チームに無理を強いれば優秀な人材を失うおそれがある。仕事が増加する一",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14879"
-    },
-    {
-      "date": "2026-11-18",
-      "title": "あなたは自分が思うほど「協働が得意なリーダー」ではない 対処に役立つ4つの戦略",
-      "summary": "リーダーの多くは協働の巧みさを自負しているが、その認識は部下や同僚とギャップがある。背景には、昇進に伴って「会話の支配」や「マイクロマネジメント」といった協働を",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14881"
     }
   ]
 }
