@@ -1,14 +1,22 @@
 {
-  "last_updated": "2026-12-02T17:55:54+09:00",
+  "last_updated": "2026-12-03T21:53:47+09:00",
   "total": 30,
   "articles": [
     {
       "date": "2026-12-02",
-      "title": "｢視聴率を下げる気か！｣と責められたTVer､｢鬼門｣と呼ばれたベネッセのUdemy…逆風を越えた2人の【謙虚で真摯な】巻き込み術 | キャリア・教育 | 東洋経済オンライン",
-      "summary": "新規事業の担当者が社内で孤立しがちなのはなぜか。実際に｢TVer｣や｢Udemy｣プロジェクトを担った現場のリーダーは､\"カリスマ性\"ではなく謙虚と気配りで周囲",
-      "cat": "explore",
-      "source": "東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966176?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+      "title": "リーダーへの昇進を躊躇する人の適性を見極める方法 7つの問いから判断する",
+      "summary": "企業は自己主張が強く意欲的な人物をリーダーに選びがちだが、意欲と資質は必ずしも一致しない。その一方で、現実的な思考や謙虚さゆえに昇進を躊躇する優秀な人材は、能力",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/14943"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "ウォーレン・バフェットがマネジメントについて教えてくれたこと 正しい企業経営とは何か",
+      "summary": "ウォーレン・バフェットは、投資家としてだけでなく、経営者としても大きな功績を残した。競争優位を重視する戦略、現場の自律性を尊重する分権型組織、明快な株主への手紙",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15299"
     },
     {
       "date": "2026-12-02",
@@ -33,6 +41,14 @@
       "cat": "tech",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/15171"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "｢視聴率を下げる気か！｣と責められたTVer､｢鬼門｣と呼ばれたベネッセのUdemy…逆風を越えた2人の【謙虚で真摯な】巻き込み術 | キャリア・教育 | 東洋経済オンライン",
+      "summary": "新規事業の担当者が社内で孤立しがちなのはなぜか。実際に｢TVer｣や｢Udemy｣プロジェクトを担った現場のリーダーは､\"カリスマ性\"ではなく謙虚と気配りで周囲",
+      "cat": "explore",
+      "source": "東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966176?utm_source=rss&utm_medium=http&utm_campaign=link_back"
     },
     {
       "date": "2026-12-01",
@@ -225,22 +241,6 @@
       "cat": "tech",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/15215"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "なぜ中間管理職にもリーダーシップが求められるのか 『なぜあのマネジャーには人がついてくるのか 「北風と太陽」のリーダーシップ論』第14回",
-      "summary": "中間管理職にもリーダーシップは本当に必要なのか。マネジメントを差し置いて変革ばかりに注力していたら、既存のシステムが機能しなくなり、ビジネスが立ちいかなくなるの",
-      "cat": "tech",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15094"
-    },
-    {
-      "date": "2026-11-21",
-      "title": "株式報酬を与えるだけでは、従業員の行動は変わらない 日々の「仕事の価値」をどう伝えるべきか",
-      "summary": "従業員に株式報酬を与えるだけでは、主体的な行動は生まれない。ハーバード・ビジネス・スクール（HBS）の研究によると、日々の業務が企業価値を高め、それが自身の利益",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14906"
     }
   ]
 }
