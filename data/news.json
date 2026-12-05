@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-04T11:20:54+09:00",
+  "last_updated": "2026-12-05T03:57:30+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-04",
+      "title": "負けつつある組織を勝つために戦う組織に変える ［インタビュー］元ペイパルCEOは米通信大手を再建できるか",
+      "summary": "ダン・シュルマンは、ペイパルのCEOを務めた9年間で類い稀なリーダーシップを発揮し、組織文化をはじめとするさまざまな変革を行い、急成長を牽引した。2023年に退",
+      "cat": "tech",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15233"
+    },
     {
       "date": "2026-12-02",
       "title": "リーダーへの昇進を躊躇する人の適性を見極める方法 7つの問いから判断する",
@@ -233,14 +241,6 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/14941"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "編集部が厳選、今週の必読記事13選：2026年11月14日〜11月20日公開 リーダーに求められる「構想力」と「実行力」の両輪",
-      "summary": "AIの進化は、企業の競争環境や経営戦略、組織運営を大きく変えつつある。一方で、人手不足への対応や組織文化の醸成、従業員への支援など、人間に関わる課題も重要性を増",
-      "cat": "tech",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15215"
     }
   ]
 }
