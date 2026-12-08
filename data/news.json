@@ -1,7 +1,39 @@
 {
-  "last_updated": "2026-12-07T03:53:07+09:00",
+  "last_updated": "2026-12-08T07:57:10+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-08",
+      "title": "個から始まるしなやかな組織改善 小さな機会をとらえ、粘り強く働きかける",
+      "summary": "組織を改善するにはどうすればよいか。方法はさまざまだが、大別すると、外科療法（外部から働きかける）と内科療法（内部から働きかける）の2つに分けられる。たとえば、",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/12681"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "人を採れば売り上げ増は誤り…KPMGコンサルが舵を切る採用ペース抑制 AI時代に直面する｢作業代行モデル｣の限界 | ビジネス | 東洋経済オンライン",
+      "summary": "急成長を続けるKPMGコンサルティングが､あえて採用ペースを抑え｢頭数｣に頼らない成長戦略へと舵を切りました。AI時代の到来とビジネスモデル変革に直面し､同社は",
+      "cat": "tech",
+      "source": "東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966897?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "経営も登山も頂上にたどり着くことがゴールではない ［インタビュー］生還こそ、成功である",
+      "summary": "創業51年を迎えたアウトドアメーカーのモンベルは、近年、売上げを急速に伸ばしている。2019年8月期に約840億円だった売上高は、インバウンド需要などを背景に、",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15234"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "チームの睡眠不足の原因はリーダーにある アプリや制度の導入だけでは解決しない",
+      "summary": "睡眠不足は、リーダーの判断力や問題解決能力を低下させ、部下への不適切な言動にもつながる。2026年の調査では、管理職の39％が週4日以上睡眠不足で、10年前から",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15016"
+    },
     {
       "date": "2026-12-06",
       "title": "数字だけの目標を追いかけるゲームに興味はない ［インタビュー］価値を100倍にできるのはどこか",
@@ -209,38 +241,6 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/15165"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "AI投資で財務リターンを着実に得る方法 問題はテクノロジーや人材でなく戦略にある",
-      "summary": "AI投資が過熱する一方、多くの企業で財務的リターンが測定できない「価値ギャップ」が深刻化している。背景には、技術や人材ではなく戦略の不在がある。本稿では、投資を",
-      "cat": "tech",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14910"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "海外研修に2億円、子ども1人に4万円　Plan・Do・Seeの戦略的福利厚生 (Plan・Do・Seeの人的資本経営)",
-      "summary": "Plan・Do・Seeは社員のサービス力を高めるため研修費に惜しまず予算を投じる。今年はゼネラルマネジャーやマネジャーなどを対象に、予算1人150万円の海外研修",
-      "cat": "deep",
-      "source": "日経ビジネス",
-      "url": "https://business.nikkei.com/atcl/gen/19/00965/112400003/"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "人を動かすために本当に必要なのは、話術ではなく敬意である 駆け引きに頼っていないか",
-      "summary": "従来の説得術は、お世辞や感情への訴えかけ、社会的圧力などによって相手を心理的に操作する傾向があった。哲学者のコリン・マーシャルは、こうした手法に異を唱え、相手を",
-      "cat": "tech",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14883"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "初任給33万円、その先の昇給額も可視化　Plan・Do・Seeの「見える賃金表」 (Plan・Do・Seeの人的資本経営)",
-      "summary": "ブライダル、飲食、ホテル事業を運営するPlan・Do・Seeは人的資本経営を武器に成長してきた。同社独自の賃金テーブルは、従業員のスキルマップとしてだけでなく、",
-      "cat": "deep",
-      "source": "日経ビジネス",
-      "url": "https://business.nikkei.com/atcl/gen/19/00965/112400002/"
     }
   ]
 }
