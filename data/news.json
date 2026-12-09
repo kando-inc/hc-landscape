@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-12-08T07:57:10+09:00",
+  "last_updated": "2026-12-09T07:18:21+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-08",
+      "title": "日本企業は「突出した個人」との関係をどのように築くべきか ［第7回］標準化された人事制度を進化させる",
+      "summary": "優れた人材が経営の根幹であることは、いつの時代も変わらない。しかし人材獲得競争が熾烈の度を極める現代では、優れた人材の獲得と定着を図る重要性は否応なく高まってい",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15230"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "生産財価格政策のためのリスク・マネジメント",
+      "summary": "予測できない原材料コストの変動が激しいなかで、価格をどう決めるか、その分析法を提案する。",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/14481"
+    },
     {
       "date": "2026-12-08",
       "title": "個から始まるしなやかな組織改善 小さな機会をとらえ、粘り強く働きかける",
@@ -9,14 +25,6 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/12681"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "人を採れば売り上げ増は誤り…KPMGコンサルが舵を切る採用ペース抑制 AI時代に直面する｢作業代行モデル｣の限界 | ビジネス | 東洋経済オンライン",
-      "summary": "急成長を続けるKPMGコンサルティングが､あえて採用ペースを抑え｢頭数｣に頼らない成長戦略へと舵を切りました。AI時代の到来とビジネスモデル変革に直面し､同社は",
-      "cat": "tech",
-      "source": "東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966897?utm_source=rss&utm_medium=http&utm_campaign=link_back"
     },
     {
       "date": "2026-12-07",
@@ -33,6 +41,14 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/15016"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "人を採れば売り上げ増は誤り…KPMGコンサルが舵を切る採用ペース抑制 AI時代に直面する｢作業代行モデル｣の限界 | ビジネス | 東洋経済オンライン",
+      "summary": "急成長を続けるKPMGコンサルティングが､あえて採用ペースを抑え｢頭数｣に頼らない成長戦略へと舵を切りました。AI時代の到来とビジネスモデル変革に直面し､同社は",
+      "cat": "tech",
+      "source": "東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966897?utm_source=rss&utm_medium=http&utm_campaign=link_back"
     },
     {
       "date": "2026-12-06",
@@ -225,22 +241,6 @@
       "cat": "deep",
       "source": "日経ビジネス",
       "url": "https://business.nikkei.com/atcl/gen/19/00965/112500004/"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "情報にアクセスしやすくなることと引き換えに生じるリスク 「覚える価値がある」ものが変わる",
-      "summary": "社内SNSやAIツールの普及に伴い、情報へのアクセスが容易になった現在、知識の「所在」ばかりを記憶する「つながりのトレードオフ」が存在する。本稿では、情報検索が",
-      "cat": "tech",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14911"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "大人の思考が進化する4つの段階：オットー・ラスキーの「認知的発達理論」で捉える① 連載『成人発達理論で考える部下の育て方とリーダーの成長』第38回",
-      "summary": "マネジャーが論理的に正しい判断を下しても組織が動かない、あるいは成果に結びつかないケースが少なくない。その背景には、知識やスキルの不足ではなく、現実を捉える思考",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15165"
     }
   ]
 }
