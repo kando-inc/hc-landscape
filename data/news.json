@@ -1,10 +1,50 @@
 {
-  "last_updated": "2026-12-09T07:18:21+09:00",
+  "last_updated": "2026-12-10T10:56:41+09:00",
   "total": 30,
   "articles": [
     {
+      "date": "2026-12-10",
+      "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
+      "summary": "",
+      "cat": "policy",
+      "source": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "宿泊・飲食業界の知られざる雄、Plan・Do・See　初任給は33万円　異色の人的資本経営 (第2特集)",
+      "summary": "ホテル、飲食事業を主力とするPlan・Do・See（プラン・ドゥ・シー、東京・港）。非上場ながら業界では知られた企業だ。高い利益率をたたき出して成長を続けている",
+      "cat": "deep",
+      "source": "日経ビジネス",
+      "url": "https://business.nikkei.com/atcl/NBD/19/00117/00441/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "ノジマ、バイト減給で学生の乱 「出る杭は伸ばす」能力・成果主義の死角 (人的資本の現場から)",
+      "summary": "家電量販大手ノジマの競争力の源泉は独自の人材戦略にある。年齢や雇用形態を問わずに処遇する制度を学生アルバイトにも徹底し、貢献度に応じて報いてきた。だが一部の学生",
+      "cat": "deep",
+      "source": "日経ビジネス",
+      "url": "https://business.nikkei.com/atcl/gen/19/00636/120800133/"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "目標設定：強い会社は何が違うのか 編集長ブログ",
+      "summary": "『DIAMOND ハーバード・ビジネス・レビュー』（DHBR）2027年1月号の特集は「目標設定：強い会社は何が違うのか」です。数字の達成だけにとらわれ、目標が",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15182"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "複雑な問題を解決できるリーダーは、何をどう考えているのか：優秀な若手の退職をオットー・ラスキーの「認知的発達理論」で捉える② 連載『成人発達理論で考える部下の育て方とリーダーの成長』第39回",
+      "summary": "複雑な問題に直面したリーダーには、原因を一つに絞るだけでなく、背景にある文脈や関係性の変化に目を向ける思考力が求められる。物事の関係や変容を多面的に捉える弁証法",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15216"
+    },
+    {
       "date": "2026-12-08",
-      "title": "日本企業は「突出した個人」との関係をどのように築くべきか ［第7回］標準化された人事制度を進化させる",
+      "title": "日本企業は「突出した個人」との関係をどのように築くべきか  DHBR創刊50周年：識者が示すマネジメントのこれから［第7回］標準化された人事制度を進化させる",
       "summary": "優れた人材が経営の根幹であることは、いつの時代も変わらない。しかし人材獲得競争が熾烈の度を極める現代では、優れた人材の獲得と定着を図る重要性は否応なく高まってい",
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
@@ -25,6 +65,14 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/12681"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "日本企業は「突出した個人」との関係をどのように築くべきか ［第7回］標準化された人事制度を進化させる",
+      "summary": "優れた人材が経営の根幹であることは、いつの時代も変わらない。しかし人材獲得競争が熾烈の度を極める現代では、優れた人材の獲得と定着を図る重要性は否応なく高まってい",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15230"
     },
     {
       "date": "2026-12-07",
@@ -193,54 +241,6 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/14909"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "改善の得意な現場こそ、実は変革に向いている 『なぜあのマネジャーには人がついてくるのか 「北風と太陽」のリーダーシップ論』第15回",
-      "summary": "中間管理職から見れば、変革は遠い話に聞こえる。しかし「変えていく」ことに伴うダイナミズムは、チーム全体をぐっと高いところへ押し上げる効果をもたらす。リーダーシッ",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15129"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Plan・Do・See高収益の理由　浅葉社長「新規出店は全席を毎日埋めてから」  (Plan・Do・Seeの人的資本経営)",
-      "summary": "独自の人的資本経営で成長してきたPlan・Do・See。海外人材の育成にも力を入れ、地銀にも出資する。非上場企業であることも手伝って、同社の実態はつかみづらい。",
-      "cat": "deep",
-      "source": "日経ビジネス",
-      "url": "https://business.nikkei.com/atcl/gen/19/00965/112600005/"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "安価で安易なAIによる監視が従業員の不信感や離職を招く 「管理の罠」に陥っていないか",
-      "summary": "AI技術の進化により、企業は従業員や顧客を安価かつ容易に監視できるようになった。しかし、過度な管理には、目に見える運用コストだけでなく、従業員の不信感や離職を招",
-      "cat": "tech",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14908"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "｢嵐｣社長《タレントの政治利用に異議》が｢戦争賛成者｣と批判殺到…実は反戦と縁が深い？ジャニタレの\"意外な背景\" | ライフ | 東洋経済オンライン",
-      "summary": "嵐の楽曲を反戦デモに使用しようという動きの中で､｢株式会社嵐｣の四宮隆史社長のXポストが注目を集めています。嵐をはじめとしたSTARTOのタレントと\"反戦\"を巡",
-      "cat": "deep",
-      "source": "東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966236?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "ダウ コーニング社の多次元組織成功への条件",
-      "summary": "意思決定が下部に下され、コミュニケーションが改善され、革新に多くの重点がおかれる。",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14434"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Plan・Do・Seeが海外人材育成で脚光　1700人輩出、八芳園や三井不が頼る (Plan・Do・Seeの人的資本経営)",
-      "summary": "ホテルやレストランを手掛けるPlan・Do・Seeは海外人材の育成に秀でた企業としても知られ、八芳園や三井不動産などサービスを強みとする多くの企業に頼られている",
-      "cat": "deep",
-      "source": "日経ビジネス",
-      "url": "https://business.nikkei.com/atcl/gen/19/00965/112500004/"
     }
   ]
 }
