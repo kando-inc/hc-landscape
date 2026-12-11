@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-10T10:56:41+09:00",
+  "last_updated": "2026-12-11T11:51:16+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-11",
+      "title": "イノベート・アメリカの処方箋",
+      "summary": "アメリカ産業界はイノベーションに及び腰になっている。このような防衛的経営からいかに脱すべきか。アメリカ競争力評議会会長に、その方向性を聞く。",
+      "cat": "explore",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/14617"
+    },
     {
       "date": "2026-12-10",
       "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
@@ -17,14 +25,6 @@
       "cat": "deep",
       "source": "日経ビジネス",
       "url": "https://business.nikkei.com/atcl/NBD/19/00117/00441/"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "ノジマ、バイト減給で学生の乱 「出る杭は伸ばす」能力・成果主義の死角 (人的資本の現場から)",
-      "summary": "家電量販大手ノジマの競争力の源泉は独自の人材戦略にある。年齢や雇用形態を問わずに処遇する制度を学生アルバイトにも徹底し、貢献度に応じて報いてきた。だが一部の学生",
-      "cat": "deep",
-      "source": "日経ビジネス",
-      "url": "https://business.nikkei.com/atcl/gen/19/00636/120800133/"
     },
     {
       "date": "2026-12-09",
@@ -57,6 +57,14 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/14481"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "ノジマ、バイト減給で学生の乱 「出る杭は伸ばす」能力・成果主義の死角 (人的資本の現場から)",
+      "summary": "家電量販大手ノジマの競争力の源泉は独自の人材戦略にある。年齢や雇用形態を問わずに処遇する制度を学生アルバイトにも徹底し、貢献度に応じて報いてきた。だが一部の学生",
+      "cat": "deep",
+      "source": "日経ビジネス",
+      "url": "https://business.nikkei.com/atcl/gen/19/00636/120800133/"
     },
     {
       "date": "2026-12-08",
@@ -233,14 +241,6 @@
       "cat": "policy",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/15217"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "問題があるのに辞めさせられない「アンタッチャブル人材」にどう対処するか 経営トップとの関係や過去の実績が制約に",
-      "summary": "あなたの組織には、チームのパフォーマンスを阻害し、個人としても成果を出していないにもかかわらず、辞めさせることができない「アンタッチャブル人材」がいないだろうか",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14909"
     }
   ]
 }
