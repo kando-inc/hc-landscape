@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T11:51:16+09:00",
+  "last_updated": "2026-12-12T12:01:24+09:00",
   "total": 30,
   "articles": [
     {
@@ -17,14 +17,6 @@
       "cat": "policy",
       "source": "厚生労働省",
       "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "宿泊・飲食業界の知られざる雄、Plan・Do・See　初任給は33万円　異色の人的資本経営 (第2特集)",
-      "summary": "ホテル、飲食事業を主力とするPlan・Do・See（プラン・ドゥ・シー、東京・港）。非上場ながら業界では知られた企業だ。高い利益率をたたき出して成長を続けている",
-      "cat": "deep",
-      "source": "日経ビジネス",
-      "url": "https://business.nikkei.com/atcl/NBD/19/00117/00441/"
     },
     {
       "date": "2026-12-09",
@@ -57,6 +49,14 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/14481"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "宿泊・飲食業界の知られざる雄、Plan・Do・See　初任給は33万円　異色の人的資本経営 (第2特集)",
+      "summary": "ホテル、飲食事業を主力とするPlan・Do・See（プラン・ドゥ・シー、東京・港）。非上場ながら業界では知られた企業だ。高い利益率をたたき出して成長を続けている",
+      "cat": "deep",
+      "source": "日経ビジネス",
+      "url": "https://business.nikkei.com/atcl/NBD/19/00117/00441/"
     },
     {
       "date": "2026-12-09",
