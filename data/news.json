@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-12T12:01:24+09:00",
+  "last_updated": "2026-12-13T09:50:44+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-12",
+      "title": "AI時代の組織に必要なのは「柔軟に適応する文化」である 鍛えるべき5つのポイント",
+      "summary": "多くの企業がAI導入を急ぎ、「AI対応ができる組織文化」という理想像を追い求めている。しかし、固定的な完成形を目指すほど組織は疲弊し、変化の波に取り残される逆説",
+      "cat": "tech",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15014"
+    },
     {
       "date": "2026-12-11",
       "title": "イノベート・アメリカの処方箋",
@@ -233,14 +241,6 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/14447"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "課題も含めて開示する、味の素の経営戦略と連動した人的資本経営 味の素 人事部グローバル企画グループマネージャー 河村博司氏に聞く",
-      "summary": "味の素グループは、人的資本に関する情報開示において、他社の模倣や横並びを意識することなく、自社独自の開示姿勢を貫き、課題やネガティブな情報も赤裸々に開示してきた",
-      "cat": "policy",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15217"
     }
   ]
 }
