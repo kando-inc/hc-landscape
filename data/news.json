@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T09:50:44+09:00",
+  "last_updated": "2026-12-14T10:19:55+09:00",
   "total": 30,
   "articles": [
     {
@@ -19,14 +19,6 @@
       "url": "https://dhbr.diamond.jp/articles/-/14617"
     },
     {
-      "date": "2026-12-10",
-      "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
-      "summary": "",
-      "cat": "policy",
-      "source": "厚生労働省",
-      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html"
-    },
-    {
       "date": "2026-12-09",
       "title": "目標設定：強い会社は何が違うのか 編集長ブログ",
       "summary": "『DIAMOND ハーバード・ビジネス・レビュー』（DHBR）2027年1月号の特集は「目標設定：強い会社は何が違うのか」です。数字の達成だけにとらわれ、目標が",
@@ -41,6 +33,14 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/15216"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
+      "summary": "",
+      "cat": "policy",
+      "source": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html"
     },
     {
       "date": "2026-12-08",
