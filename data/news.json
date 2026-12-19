@@ -1,7 +1,47 @@
 {
-  "last_updated": "2026-12-18T01:51:13+09:00",
+  "last_updated": "2026-12-19T01:46:40+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-18",
+      "title": "変動給が企業に思わぬ損失をもたらす理由 悪影響を軽減する5つの対策",
+      "summary": "業績や市場動向に連動する変動給は、企業にとっては柔軟なコスト管理ができる一方で、従業員の心身を損ない優秀な人材の離職を引き起こすリスクがある。その結果、企業も採",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15019"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "リーダーになるために、戦術家から戦略家へシフトせよ 連載『ハーバード・ビジネス・レビューが贈る リーダーを支える365の言葉』第53回",
+      "summary": "予定がぎっしり詰まった慌ただしい日々の中で、学習に時間を割くことは意外と難しい。そんな毎日を過ごす中でも1日1ページめくるだけで、自身を問い直し、重点課題を見つ",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15266"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "ホンダ「スーパーカブ」に学ぶ、世界で通用する製品のつくり方 新興国から市場を変える「リバース・イノベーション」の実践",
+      "summary": "多くの企業は新興国市場に参入する際、既存製品の機能を削って価格を下げるなどの誤った戦略を採り、失敗しがちだ。真に求められるのは、現地のニーズを起点に低価格と高い",
+      "cat": "explore",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15013"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "AIは中小企業のサイバーリスクとそのセキュリティ対策をどのように変えるか 限られた資源で競争優位を築く",
+      "summary": "AIの進化でサイバー攻撃が高度化・自動化する一方、多くの中小企業は予算や人材の不足から「サイバーセキュリティ貧困ライン」を下回っている。背景には、シャドーAIや",
+      "cat": "tech",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15020"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "声は心の鏡",
+      "summary": "人材コンサルティング会社のCEO、ハーブ・グリーンバーグは、幼少に視力を失ったため、ずっと視覚以外の情報に頼ってきた。いわく、その人物の「声」に耳を澄ませば、見",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/14620"
+    },
     {
       "date": "2026-12-17",
       "title": "第80回労働政策審議会人材開発分科会監理団体審査部会 開催案内",
@@ -33,30 +73,6 @@
       "cat": "deep",
       "source": "東洋経済オンライン",
       "url": "https://toyokeizai.net/articles/-/967780?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "ホンダ「スーパーカブ」に学ぶ、世界で通用する製品のつくり方 新興国から市場を変える「リバース・イノベーション」の実践",
-      "summary": "多くの企業は新興国市場に参入する際、既存製品の機能を削って価格を下げるなどの誤った戦略を採り、失敗しがちだ。真に求められるのは、現地のニーズを起点に低価格と高い",
-      "cat": "explore",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15013"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "AIは中小企業のサイバーリスクとそのセキュリティ対策をどのように変えるか 限られた資源で競争優位を築く",
-      "summary": "AIの進化でサイバー攻撃が高度化・自動化する一方、多くの中小企業は予算や人材の不足から「サイバーセキュリティ貧困ライン」を下回っている。背景には、シャドーAIや",
-      "cat": "tech",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15020"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "声は心の鏡",
-      "summary": "人材コンサルティング会社のCEO、ハーブ・グリーンバーグは、幼少に視力を失ったため、ずっと視覚以外の情報に頼ってきた。いわく、その人物の「声」に耳を澄ませば、見",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14620"
     },
     {
       "date": "2026-12-15",
@@ -225,22 +241,6 @@
       "cat": "tech",
       "source": "東洋経済オンライン",
       "url": "https://toyokeizai.net/articles/-/966897?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "数字だけの目標を追いかけるゲームに興味はない ［インタビュー］価値を100倍にできるのはどこか",
-      "summary": "リクルートホールディングスは1960年の創業以来、時代の変化を的確に捉えて、ビジネスモデルを柔軟に再構築しながら、持続的かつ急速な成長を続けてきた。2021年よ",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15238"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "編集部が厳選、今週の必読記事9選：2026年11月28日〜12月4日公開 バフェットの哲学に学ぶ、物事を多面的に理解することの重要性",
-      "summary": "AIの急速な普及に伴う社会的反発や規制強化は、企業戦略にも影響を及ぼし始めている。変化の激しい時代だからこそ、普遍的な経営の原則と新たな課題の双方に目を向ける必",
-      "cat": "tech",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15316"
     }
   ]
 }
