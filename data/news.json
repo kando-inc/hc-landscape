@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-19T01:46:40+09:00",
+  "last_updated": "2026-12-20T01:32:21+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-19",
+      "title": "従業員の危機対応ボランティアを企業として支援すべき理由 座学では得られないリーダーシップスキルを育む",
+      "summary": "災害やパンデミックなどの危機対応ボランティアは、地域支援だけでなく従業員のレジリエンスや適応力、革新性を高める強力な経験となる。不確実な現場で行動し責任を負うこ",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15017"
+    },
     {
       "date": "2026-12-18",
       "title": "変動給が企業に思わぬ損失をもたらす理由 悪影響を軽減する5つの対策",
@@ -233,14 +241,6 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/15016"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "人を採れば売り上げ増は誤り…KPMGコンサルが舵を切る採用ペース抑制 AI時代に直面する｢作業代行モデル｣の限界 | ビジネス | 東洋経済オンライン",
-      "summary": "急成長を続けるKPMGコンサルティングが､あえて採用ペースを抑え｢頭数｣に頼らない成長戦略へと舵を切りました。AI時代の到来とビジネスモデル変革に直面し､同社は",
-      "cat": "tech",
-      "source": "東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966897?utm_source=rss&utm_medium=http&utm_campaign=link_back"
     }
   ]
 }
