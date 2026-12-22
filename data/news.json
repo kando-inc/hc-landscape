@@ -1,7 +1,47 @@
 {
-  "last_updated": "2026-12-21T01:41:36+09:00",
+  "last_updated": "2026-12-22T03:37:01+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-22",
+      "title": "「おべっか」を使うAIが組織にもたらす代償 デフォルト設定のまま放置していないか",
+      "summary": "デフォルト設定のまま「おべっか」を使うAIを利用していると、従業員の創造性や判断力が損なわれ、組織文化や業績を蝕むおそれがある。背景には、多くの企業が十分な検証",
+      "cat": "tech",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15122"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "労働政策審議会建議「人材開発分科会報告～労働市場のインフラとなるスキル情報を整備し、実践的な人材育成を加速～について」を公表します",
+      "summary": "",
+      "cat": "policy",
+      "source": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/stf/newpage_78110.html"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "「リスキリングと健康管理」に積極投資を　“ロンジェビティ経営”に二つの勝機 (ビジネスTopics)",
+      "summary": "『人生100年時代のキャリア・ロンジェビティ』の著者で、ジャパン・リスキリング・イニシアチブ代表理事の後藤宗明氏は、リスキリングの前に、その土台となる「ロンジェ",
+      "cat": "deep",
+      "source": "日経ビジネス",
+      "url": "https://business.nikkei.com/atcl/gen/19/00461/121100734/"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "リーダーシップチームに足りていないのは「生産的な対立」だ よりよい意思決定のために実践すべき4つの方法",
+      "summary": "同僚への敬意を重んじるあまり、異論を避ける「受動的な平和」に陥るリーダーシップチームは少なくない。しかし、不確実性の高い現代では、アイデアや意思決定をめぐる「生",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15018"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "現場の意思決定を科学する",
+      "summary": "経営者のみならず、一般社員も日々、さまざまな意思決定を下している。しかし、この現場における意思決定の質が吟味されたことはない。エンタープライズ・ディシジョン・マ",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/14628"
+    },
     {
       "date": "2026-12-20",
       "title": "なぜAIを導入しても成果が出ないのか　人材戦略、3つの間違い (人的資本経営のキホン)",
@@ -201,46 +241,6 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/15182"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "複雑な問題を解決できるリーダーは、何をどう考えているのか：優秀な若手の退職をオットー・ラスキーの「認知的発達理論」で捉える② 連載『成人発達理論で考える部下の育て方とリーダーの成長』第39回",
-      "summary": "複雑な問題に直面したリーダーには、原因を一つに絞るだけでなく、背景にある文脈や関係性の変化に目を向ける思考力が求められる。物事の関係や変容を多面的に捉える弁証法",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15216"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
-      "summary": "",
-      "cat": "policy",
-      "source": "厚生労働省",
-      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "日本企業は「突出した個人」との関係をどのように築くべきか  DHBR創刊50周年：識者が示すマネジメントのこれから［第7回］標準化された人事制度を進化させる",
-      "summary": "優れた人材が経営の根幹であることは、いつの時代も変わらない。しかし人材獲得競争が熾烈の度を極める現代では、優れた人材の獲得と定着を図る重要性は否応なく高まってい",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15230"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "生産財価格政策のためのリスク・マネジメント",
-      "summary": "予測できない原材料コストの変動が激しいなかで、価格をどう決めるか、その分析法を提案する。",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14481"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "宿泊・飲食業界の知られざる雄、Plan・Do・See　初任給は33万円　異色の人的資本経営 (第2特集)",
-      "summary": "ホテル、飲食事業を主力とするPlan・Do・See（プラン・ドゥ・シー、東京・港）。非上場ながら業界では知られた企業だ。高い利益率をたたき出して成長を続けている",
-      "cat": "deep",
-      "source": "日経ビジネス",
-      "url": "https://business.nikkei.com/atcl/NBD/19/00117/00441/"
     }
   ]
 }
