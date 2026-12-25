@@ -1,7 +1,31 @@
 {
-  "last_updated": "2026-12-24T02:58:10+09:00",
+  "last_updated": "2026-12-25T02:50:42+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-25",
+      "title": "広告代理店は｢広告枠を売る会社｣から抜け出せるか…アニメやタレントを育てて稼ぐために変えるべき儲け方とは？ | ライフ | 東洋経済オンライン",
+      "summary": "数々の社会現象を生み出してきた日本の広告代理店。しかし動画配信の時代を迎え､広告枠を売るだけのビジネスは難しい局面に入っています。それでも残る独自の強みを生かす",
+      "cat": "deep",
+      "source": "東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/966230?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "ひらめきは出発点にすぎない",
+      "summary": "「ひらめきの瞬間」を指してイノベーションというのは容易だ。ひらめきを製品化に結びつけることこそイノベーションなのだ。しかし、製品化に至るには堅忍不抜の精神が必要",
+      "cat": "explore",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/14626"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "上司をマネジメントする ［名著論文再掲］「ボスマネジメント」の心得",
+      "summary": "優秀な人は、上司と相互依存の関係にあると考え、これを主体的に管理できなければ、自身の成果も挙がらないことを心得ている。上司が部下をマネジメントするのと同様に、部",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/14568"
+    },
     {
       "date": "2026-12-22",
       "title": "山口周さんに聞く「組織で創造性を育むには、足し算よりも引き算の発想が必要だ」 『新・ピクサー流 創造するちから』から考えたこと②",
@@ -217,30 +241,6 @@
       "cat": "tech",
       "source": "日経ビジネス",
       "url": "https://business.nikkei.com/atcl/gen/19/00968/120200006/"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "職場で同僚ではなくAIに頼ると、なぜチームの結束力は弱まるのか リレーションスリッピングによる2つの悪影響と4つの対応策",
-      "summary": "職場でAI活用が進む一方、同僚の代わりにAIに頼ることでチームの信頼や連携が弱まる「リレーションスリッピング」が広がっている。背景には、個人の成果を重視するイン",
-      "cat": "tech",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15065"
-    },
-    {
-      "date": "2026-12-12",
-      "title": "AI時代の組織に必要なのは「柔軟に適応する文化」である 鍛えるべき5つのポイント",
-      "summary": "多くの企業がAI導入を急ぎ、「AI対応ができる組織文化」という理想像を追い求めている。しかし、固定的な完成形を目指すほど組織は疲弊し、変化の波に取り残される逆説",
-      "cat": "tech",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/15014"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "イノベート・アメリカの処方箋",
-      "summary": "アメリカ産業界はイノベーションに及び腰になっている。このような防衛的経営からいかに脱すべきか。アメリカ競争力評議会会長に、その方向性を聞く。",
-      "cat": "explore",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14617"
     }
   ]
 }
