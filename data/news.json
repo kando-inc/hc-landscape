@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-12-28T02:30:20+09:00",
+  "last_updated": "2026-12-29T04:29:40+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-29",
+      "title": "リーダーはデジタル変革を牽引する「ウェイファインダー」を活用せよ 3つの実践策",
+      "summary": "AIの可能性を戦略的優位につなげる道を見出せない組織は多い。変革で成果を上げる組織は、新しいテクノロジーを使いこなす「デジタル・ウェイファインダー」という従業員",
+      "cat": "tech",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15083"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
+      "summary": "",
+      "cat": "policy",
+      "source": "厚生労働省",
+      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html"
+    },
     {
       "date": "2026-12-27",
       "title": "官僚主義の語源",
@@ -225,22 +241,6 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/14494"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "日銀、総裁らへの「内部通報」4日後に退行命令　通報者の失望が招く訴訟リスク (人的資本の現場から)",
-      "summary": "2026年12月1日、改正公益通報者保護法が施行された。通報を理由とする解雇や懲戒処分には、刑事罰が設けられた。企業や公的機関には、これまで以上に厳格な対応が求",
-      "cat": "deep",
-      "source": "日経ビジネス",
-      "url": "https://business.nikkei.com/atcl/gen/19/00636/121500135/"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "住友商事、JFEが統合報告書で新方式　人的資本開示はAIが「最初の読者」に (人的資本の現場から)",
-      "summary": "企業の情報開示の「最初の読者」がAIになる時代。AIには「くどいくらい文章で説明する」のがベストだ。投資家の目に留まる報告書の最新ルールとは。",
-      "cat": "policy",
-      "source": "日経ビジネス",
-      "url": "https://business.nikkei.com/atcl/gen/19/00636/121100134/"
     }
   ]
 }
