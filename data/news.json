@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-12-29T04:29:40+09:00",
+  "last_updated": "2026-12-30T03:08:13+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-30",
+      "title": "包摂性の高いリーダーになるには、謙虚な姿勢が欠かせない 連載『ハーバード・ビジネス・レビューが贈る リーダーを支える365の言葉』第59回",
+      "summary": "予定がぎっしり詰まった慌ただしい日々の中で、学習に時間を割くことは意外と難しい。そんな毎日を過ごす中でも1日1ページめくるだけで、自身を問い直し、重点課題を見つ",
+      "cat": "deep",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/15272"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "NHK紅白･二宮和也 VS Netflixカウコン･櫻井翔で｢対決ムード｣が決定的？ STARTOがNHKに気を遣わなくなった\"明確な理由\" | ライフ | 東洋経済オンライン",
+      "summary": "今年の大晦日､STARTO ENTERTAINMENTのタレントが関わるコンテンツに\"異常事態\"が起きています。NHK紅白歌合戦と､大晦日の風物詩｢カウントダウ",
+      "cat": "tech",
+      "source": "東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968654?utm_source=rss&utm_medium=http&utm_campaign=link_back"
+    },
     {
       "date": "2026-12-29",
       "title": "リーダーはデジタル変革を牽引する「ウェイファインダー」を活用せよ 3つの実践策",
@@ -225,22 +241,6 @@
       "cat": "deep",
       "source": "東洋経済オンライン",
       "url": "https://toyokeizai.net/articles/-/967780?utm_source=rss&utm_medium=http&utm_campaign=link_back"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "ティッピング・ポイント・リーダーシップ NY市警の改革者に学ぶ",
-      "summary": "多くがルドルフ・ジュリアーニの功績と評しているが、だれあろう、ウィリアム・ブラットンこそ、ニューヨークを安全な街に変えた真のリーダーである。彼のリーダーシップ・",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/12356"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "技術変化をどう管理するか",
-      "summary": "製品の技術進歩の管理で、トップ・マネジメントはいかなる役割を果たすべきか――本稿ではこの重要問題でダイバーシファイド・マニュファクチャリング社の社長が学んだ教訓",
-      "cat": "deep",
-      "source": "Harvard Business Review 日本版",
-      "url": "https://dhbr.diamond.jp/articles/-/14494"
     }
   ]
 }
