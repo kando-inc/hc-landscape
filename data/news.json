@@ -1,7 +1,15 @@
 {
-  "last_updated": "2026-12-30T03:08:13+09:00",
+  "last_updated": "2026-12-31T03:14:26+09:00",
   "total": 30,
   "articles": [
+    {
+      "date": "2026-12-30",
+      "title": "CDO：多様性からイノベーションを生み出す",
+      "summary": "性別、人種、民族など人事の多様化を使命としたCDOが人事の枠を超えて活躍している。多様性が独自性と革新性に富んだアイデアを生む。",
+      "cat": "explore",
+      "source": "Harvard Business Review 日本版",
+      "url": "https://dhbr.diamond.jp/articles/-/14633"
+    },
     {
       "date": "2026-12-30",
       "title": "包摂性の高いリーダーになるには、謙虚な姿勢が欠かせない 連載『ハーバード・ビジネス・レビューが贈る リーダーを支える365の言葉』第59回",
@@ -9,14 +17,6 @@
       "cat": "deep",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/15272"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "NHK紅白･二宮和也 VS Netflixカウコン･櫻井翔で｢対決ムード｣が決定的？ STARTOがNHKに気を遣わなくなった\"明確な理由\" | ライフ | 東洋経済オンライン",
-      "summary": "今年の大晦日､STARTO ENTERTAINMENTのタレントが関わるコンテンツに\"異常事態\"が起きています。NHK紅白歌合戦と､大晦日の風物詩｢カウントダウ",
-      "cat": "tech",
-      "source": "東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/968654?utm_source=rss&utm_medium=http&utm_campaign=link_back"
     },
     {
       "date": "2026-12-29",
@@ -49,6 +49,14 @@
       "cat": "tech",
       "source": "Harvard Business Review 日本版",
       "url": "https://dhbr.diamond.jp/articles/-/15399"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "NHK紅白･二宮和也 VS Netflixカウコン･櫻井翔で｢対決ムード｣が決定的？ STARTOがNHKに気を遣わなくなった\"明確な理由\" | ライフ | 東洋経済オンライン",
+      "summary": "今年の大晦日､STARTO ENTERTAINMENTのタレントが関わるコンテンツに\"異常事態\"が起きています。NHK紅白歌合戦と､大晦日の風物詩｢カウントダウ",
+      "cat": "tech",
+      "source": "東洋経済オンライン",
+      "url": "https://toyokeizai.net/articles/-/968654?utm_source=rss&utm_medium=http&utm_campaign=link_back"
     },
     {
       "date": "2026-12-24",
@@ -233,14 +241,6 @@
       "cat": "deep",
       "source": "日経ビジネス",
       "url": "https://business.nikkei.com/atcl/plus/00037/120900053/"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "熊谷正寿氏｢GNO 義理･人情･恩返し｣経営の光と影　\"できすぎる\"子会社トップ｢あいちゃん｣との絶妙な関係 | ビジネス | 東洋経済オンライン",
-      "summary": "GMOインターネットグループ代表･熊谷正寿氏の独自の経営スタイルが､30年以上にわたる成長の原動力となってきました。一方で組織が巨大化する中､意思決定やガバナン",
-      "cat": "deep",
-      "source": "東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/967780?utm_source=rss&utm_medium=http&utm_campaign=link_back"
     }
   ]
 }
